@@ -114,12 +114,5 @@ The write pointer indicates the location where the next data will be written int
 
 The read pointer indicates the location from which the next data will be read. It increments whenever a valid read operation occurs (rd = 1) and the FIFO is not empty.
 
-TRANSCRIPT WINDOW
-
-<img width="1137" height="552" alt="Screenshot 2026-06-18 154301" src="https://github.com/user-attachments/assets/97565303-8a1e-417d-84b4-cdb2459c72a4" />
-
-WAVEFORM
-
-<img width="1752" height="312" alt="Screenshot 2026-06-18 154327" src="https://github.com/user-attachments/assets/e274b78c-d5ef-4faf-a02e-29f20750e735" />
 
 
