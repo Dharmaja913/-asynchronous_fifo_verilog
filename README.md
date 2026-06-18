@@ -115,4 +115,3 @@ The write pointer indicates the location where the next data will be written int
 The read pointer indicates the location from which the next data will be read. It increments whenever a valid read operation occurs (rd = 1) and the FIFO is not empty.
 
 
-
